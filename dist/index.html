@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Добрий Код — сайти для малого бізнесу й Telegram-боти. Прайс та інтерактивні демо.">
+  <meta name="theme-color" content="#fbf9f4">
+  <title>Добрий Код — сайти й Telegram-боти</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">До вмісту</a>
+  <header class="header">
+    <div class="wrap top">
+      <a class="brand" href="#prices"><span class="mark" aria-hidden="true">&lt;/&gt;</span> Добрий Код<span class="dot" aria-hidden="true">.</span></a>
+      <nav aria-label="Розділи сайту">
+        <a href="#prices" aria-current="page">Прайс</a>
+        <a href="#work">Портфоліо</a>
+        <a href="#skills">Що я вмію</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap" id="main" tabindex="-1">
+    <section id="prices" data-page aria-labelledby="price-title">
+      <div class="hero">
+        <div>
+          <p class="eyebrow">Для малого бізнесу</p>
+          <h1 id="price-title">Сайти й боти<br><em>для вашої справи.</em></h1>
+          <p class="intro">Створюю сайти, на яких легко знайти потрібне, і Telegram-ботів, через які зручно записатись або залишити заявку.</p>
+          <div class="actions"><a class="button primary" href="#rates">Переглянути ціни</a><a class="button secondary" href="#work">Спробувати демо</a></div>
+        </div>
+        <div class="art" aria-hidden="true">
+          <div class="mock-site">
+            <div class="mock-bar"><i></i><i></i><i></i></div>
+            <div class="mock-body"><span>ДОБРИЙ КОД</span><strong>Ваша справа<br>в інтернеті.</strong><b>Переглянути</b></div>
+          </div>
+          <div class="mock-chat"><div class="mock-profile"><span>✦</span> Онлайн-запис</div><div class="bubble">Вітаю! На яку послугу вас записати?</div><div class="mock-option">Обрати послугу</div></div>
+        </div>
+      </div>
+      <section class="rates" id="rates" aria-labelledby="rates-title">
+        <h2 id="rates-title">Прайс</h2>
+        <p class="muted">Вартість залежить від обсягу роботи й потрібних інтеграцій.</p>
+        <div class="grid price-grid">
+          <article class="card"><span class="icon" aria-hidden="true">▤</span><h3>Сайти</h3><dl>
+            <div><dt>1 сторінка</dt><dd>від 3 500 грн</dd></div>
+            <div><dt>2–3 сторінки</dt><dd>від 6 000 грн</dd></div>
+            <div><dt>4–5 сторінок</dt><dd>від 9 000 грн</dd></div>
+            <div><dt>Кожна сторінка понад 5</dt><dd>від 1 200 грн</dd></div>
+          </dl></article>
+          <article class="card"><span class="icon" aria-hidden="true">✦</span><h3>Telegram-боти</h3><dl>
+            <div><dt>Меню та кнопки</dt><dd>від 3 000 грн</dd></div>
+            <div><dt>Запис або приймання заявок</dt><dd>від 5 500 грн</dd></div>
+          </dl></article>
+          <article class="card"><span class="icon" aria-hidden="true">▥</span><h3>Хостинг</h3><dl>
+            <div><dt>Налаштування</dt><dd>700 грн</dd></div>
+            <div><dt>Щомісячний хостинг сайту або бота</dt><dd>за тарифом сервісу</dd></div>
+          </dl><p class="muted note">Налаштування оплачується один раз.</p></article>
+        </div>
+      </section>
+    </section>
+    <section id="work" data-page hidden aria-labelledby="work-title">
+      <div class="page-heading">
+        <h1 id="work-title">Портфоліо<span class="dot">.</span></h1>
+        <p class="intro">Два демонстраційні проєкти, які можна спробувати прямо тут.</p>
+      </div>
+      <div class="grid demo-grid">
+        <article class="demo card">
+          <div class="demo-cover coffee"><span>Демо сайту</span><h2>Тепла чашка</h2><p>Кав’ярня з меню та кошиком</p></div>
+          <div class="demo-body">
+            <fieldset class="filters" id="menu-filters"><legend>Меню</legend>
+              <button type="button" data-filter="all" aria-pressed="true">Усе</button>
+              <button type="button" data-filter="drink" aria-pressed="false">Напої</button>
+              <button type="button" data-filter="food" aria-pressed="false">Випічка</button>
+            </fieldset>
+            <ul class="menu" id="menu-items">
+              <li data-kind="drink"><span>Капучино <small>75 грн</small></span><button type="button" data-item="cappuccino" aria-label="Додати капучино">Додати</button></li>
+              <li data-kind="drink"><span>Флет-вайт <small>90 грн</small></span><button type="button" data-item="flat-white" aria-label="Додати флет-вайт">Додати</button></li>
+              <li data-kind="food"><span>Мигдалевий круасан <small>105 грн</small></span><button type="button" data-item="croissant" aria-label="Додати мигдалевий круасан">Додати</button></li>
+            </ul>
+            <div class="basket">
+              <h3>Кошик</h3>
+              <ul class="menu" id="basket-items"></ul>
+              <p id="basket-total" role="status">Кошик порожній.</p>
+              <button class="button primary" id="order" type="button" disabled>Оформити демозамовлення</button>
+              <p class="feedback" id="order-feedback" role="status"></p>
+            </div>
+          </div>
+        </article>
+        <article class="demo card">
+          <div class="demo-cover salon"><span>Демо Telegram-бота</span><h2>Лінія</h2><p>Онлайн-запис до салону</p></div>
+          <div class="demo-body booking">
+            <div class="bot-header"><span class="icon" aria-hidden="true">✦</span><strong>Лінія · Бот запису</strong></div>
+            <div class="bot-flow">
+              <p class="chat-message" id="bot-message" role="status">Вітаю! Допоможу записатися до салону. Оберіть послугу.</p>
+              <div class="bot-choices" id="bot-choices"></div>
+              <button type="button" id="bot-reset" class="button secondary" hidden>Почати спочатку</button>
+            </div>
+            <p class="muted note">Демонстрація запису. Обраний час не бронюється.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section id="skills" data-page hidden aria-labelledby="skills-title">
+      <div class="page-heading">
+        <h1 id="skills-title">Що я вмію<span class="dot">.</span></h1>
+        <p class="intro">Допомагаю малому бізнесу показати свої послуги й спростити спілкування з клієнтами.</p>
+      </div>
+      <div class="grid demo-grid">
+        <article class="card"><span class="icon" aria-hidden="true">▤</span><h2>Сайти для бізнесу</h2><p>Лендінги, сайти послуг і багатосторінкові сайти з адаптивним дизайном.</p><ul><li>Меню, каталог або опис послуг</li><li>Форми заявок і кнопки зв’язку</li><li>Налаштування домену й хостингу</li></ul><a class="button secondary" href="#work">Переглянути демо сайту й бота</a></article>
+        <article class="card"><span class="icon" aria-hidden="true">✦</span><h2>Telegram-боти</h2><p>Боти, які допомагають клієнтам пройти потрібні кроки в чаті.</p><ul><li>Меню, кнопки та відповіді на часті запитання</li><li>Запис на послуги та приймання заявок</li><li>Сповіщення для адміністратора</li></ul><a class="button secondary" href="#rates">Переглянути прайс</a></article>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer">
+    <div class="contact">
+      <img class="studio-logo" src="studio-logo.png" width="124" height="124" alt="Добрий Код">
+      <div>
+        <h2>Обговорімо ваш проєкт</h2>
+        <p>@dobriy_code_studio</p>
+      </div>
+    </div>
+    <a class="button primary" href="https://www.instagram.com/dobriy_code_studio/">Написати в Instagram</a>
+  </footer>
+</body>
+</html>
